@@ -1,0 +1,66 @@
+.hero {
+  height: clamp(650px, 76vh, 800px);
+  background: #071b35;
+}
+.hero .hero-bg { background-position: center 48%; }
+.hero .hero-overlay {
+  background: linear-gradient(90deg, #071b35f5 0%, #071b35da 34%, #071b3580 65%, #071b3520 100%),
+    linear-gradient(0deg, #071b3570, transparent 42%);
+}
+.hero .hero-content > div { max-width: 720px; margin-top: -8px; }
+.hero .eyebrow {
+  display: inline-flex;
+  border: 1px solid #ffffff38;
+  background: #071b3550;
+  border-radius: 999px;
+  padding: 9px 14px;
+  color: #ffd09a;
+  font-size: 11px;
+  letter-spacing: .15em;
+}
+.hero .eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+.hero h1 {
+  font-size: clamp(58px, 6.3vw, 92px);
+  line-height: 1.02;
+  letter-spacing: -.065em;
+  margin: 22px 0 18px;
+}
+.hero .hero-copy { margin: 0; max-width: 480px; color: #e0e8ef; font-size: clamp(16px, 1.25vw, 18px); }
+.hero .hero-actions { margin-top: 26px; }
+.hero .hero-proof { margin-top: 32px; }
+.hero-proof-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #ffc17d;
+  border: 1px solid #ffffff35;
+  background: #ffffff12;
+}
+.hero .hero-proof strong { font-size: 15px; }
+.hero .hero-proof small { font-size: 13px; color: #c6d2dd; }
+.hero .scroll-cue { font-size: 10px; left: 50%; transform: translateX(-50%); }
+@media (max-width: 680px) {
+  .hero .hero-copy { font-size: 15px; }
+  .hero { height: auto; min-height: 0; }
+  .hero .hero-content { min-height: 0; padding: 48px 0 32px; }
+  .hero .scroll-cue {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    justify-content: center;
+    width: min(100% - 36px, 520px);
+    margin: 0 auto;
+    padding-bottom: 22px;
+  }
+  .hero .hero-overlay {
+    background: linear-gradient(90deg, #071b35ed, #071b3599), linear-gradient(0deg, #071b3570, transparent 45%);
+  }
+  .hero h1 { font-size: clamp(42px, 11vw, 64px); }
+  .hero .eyebrow { font-size: 9px; }
+  .hero .hero-proof strong { font-size: 13px; }
+  .hero .hero-proof small { font-size: 11px; }
+  .hero .hero-side-note { display: none; }
+}
