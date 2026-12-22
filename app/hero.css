@@ -20,7 +20,7 @@
 }
 .hero .eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 .hero h1 {
-  font-size: clamp(58px, 6.3vw, 92px);
+  font-size: clamp(54px, 5.5vw, 80px);
   line-height: 1.02;
   letter-spacing: -.065em;
   margin: 22px 0 18px;
@@ -58,7 +58,7 @@
   .hero .hero-overlay {
     background: linear-gradient(90deg, #071b35ed, #071b3599), linear-gradient(0deg, #071b3570, transparent 45%);
   }
-  .hero h1 { font-size: clamp(42px, 11vw, 64px); }
+  .hero h1 { font-size: clamp(38px, 10vw, 56px); }
   .hero .eyebrow { font-size: 9px; }
   .hero .hero-proof strong { font-size: 13px; }
   .hero .hero-proof small { font-size: 11px; }

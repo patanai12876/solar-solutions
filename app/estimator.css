@@ -197,9 +197,8 @@ body { font-size: 17px; }
 }
 .assurance-inner h2 span {
   color: var(--orange);
-  background: linear-gradient(100deg, #ffb779, #ff7300);
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background: none;
+  -webkit-text-fill-color: currentColor;
 }
 .assurance-copy {
   max-width: 870px;
